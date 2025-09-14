@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/FileIngestionSystem.API.props" />
+</Project>

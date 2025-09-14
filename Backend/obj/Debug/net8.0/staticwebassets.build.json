@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "pUVQ21jObN5/bxIyTs9QmTda9DnvEidkJJaYSy2sYlM=",
+  "Source": "FileIngestionSystem.API",
+  "BasePath": "_content/FileIngestionSystem.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
